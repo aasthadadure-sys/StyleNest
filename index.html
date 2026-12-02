@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StyleNest | Fashion Store</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar text-center">
+        Free Shipping on Orders Above ₹999
+    </div>
+
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg bg-white py-3">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                Style<span>Nest.</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="shop.html">Shop</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+
+                <div class="navbar-icons d-flex align-items-center gap-3">
+
+                    <a href="shop.html" aria-label="Search">
+                        <i class="bi bi-search"></i>
+                    </a>
+
+                    <a href="wishlist.html" aria-label="Wishlist">
+                        <i class="bi bi-heart"></i>
+                    </a>
+
+                    <a href="cart.html" aria-label="Shopping Cart">
+                        <i class="bi bi-bag"></i>
+                    </a>
+
+                    <!-- LOGIN / USER AREA -->
+
+                    <div id="authNavArea" class="d-flex align-items-center gap-3">
+
+                        <a href="login.html" class="login-link">
+                            Login
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero-section">
+
+            <div class="container">
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-6 hero-content">
+
+                        <p class="hero-subtitle">
+                            NEW SEASON COLLECTION
+                        </p>
+
+                        <h1>
+                            Discover Your
+                            <span>Unique Style.</span>
+                        </h1>
+
+                        <p class="hero-description">
+                            Explore the latest fashion trends and
+                            find outfits that express your personality.
+                            Style yourself with confidence.
+                        </p>
+
+                        <div class="hero-buttons">
+
+                            <a href="shop.html" class="btn-shop">
+                                Shop Now
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+
+                            <a href="shop.html" class="btn-explore">
+                                Explore Collection
+                            </a>
+
+                        </div>
+
+                        <div class="hero-info">
+
+                            <div>
+                                <h4>500+</h4>
+                                <p>Products</p>
+                            </div>
+
+                            <div>
+                                <h4>100%</h4>
+                                <p>Style & Comfort</p>
+                            </div>
+
+                            <div>
+                                <h4>24/7</h4>
+                                <p>Customer Support</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-6 hero-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=900&auto=format&fit=crop&q=85"
+                            alt="Fashion model wearing an elegant outfit"
+                            class="img-fluid">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SHOP BY CATEGORY SECTION -->
+
+        <section class="category-section">
+
+            <div class="container">
+
+                <div class="category-heading text-center">
+
+                    <p class="category-subtitle">
+                        EXPLORE OUR COLLECTION
+                    </p>
+
+                    <h2>
+                        Shop By <span>Category</span>
+                    </h2>
+
+                    <p class="category-description">
+                        Discover your favourite styles from our
+                        carefully selected collections.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- WOMEN -->
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="category-card">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&auto=format&fit=crop&q=85"
+                                alt="Women's Fashion">
+
+                            <div class="category-overlay">
+
+                                <h3>Women</h3>
+
+                                <a href="shop.html">
+                                    Explore Collection
+                                    <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MEN -->
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="category-card">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=600&auto=format&fit=crop&q=85"
+                                alt="Men's Fashion">
+
+                            <div class="category-overlay">
+
+                                <h3>Men</h3>
+
+                                <a href="shop.html">
+                                    Explore Collection
+                                    <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ACCESSORIES -->
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="category-card">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600&auto=format&fit=crop&q=85"
+                                alt="Fashion Accessories">
+
+                            <div class="category-overlay">
+
+                                <h3>Accessories</h3>
+
+                                <a href="shop.html">
+                                    Explore Collection
+                                    <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- FOOTWEAR -->
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="category-card">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=85"
+                                alt="Fashion Footwear">
+
+                            <div class="category-overlay">
+
+                                <h3>Footwear</h3>
+
+                                <a href="shop.html">
+                                    Explore Collection
+                                    <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED PRODUCTS SECTION -->
+
+        <section class="featured-section">
+
+            <div class="container">
+
+                <div class="featured-heading text-center">
+
+                    <p class="featured-subtitle">
+                        OUR BEST PICKS
+                    </p>
+
+                    <h2>
+                        Featured <span>Products</span>
+                    </h2>
+
+                    <p class="featured-description">
+                        Discover our handpicked collection of
+                        stylish and trending fashion essentials.
+                    </p>
+
+                </div>
+
+
+                <div class="row g-4">
+
+
+                    <!-- PRODUCT 1 -->
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="product-card">
+
+                            <div class="product-image">
+
+                                <span class="product-badge">NEW</span>
+
+                                <button
+                                    class="wishlist-btn"
+                                    data-id="1"
+                                    type="button"
+                                    aria-label="Add Classic Beige Blazer to wishlist">
+
+                                    <i class="bi bi-heart"></i>
+
+                                </button>
+
+                                <img
+                                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPt65xkNSHtCDbTmYwuvlUtYX-k6s4AaaG8iYyodHnKg&s=10"
+                                    alt="Classic Beige Blazer">
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <p class="product-category">
+                                    WOMEN'S FASHION
+                                </p>
+
+                                <h3>Classic Beige Blazer</h3>
+
+                                <div class="product-price">
+                                    <span>₹1,499</span>
+                                    <del>₹1,999</del>
+                                </div>
+
+                                <a href="product-details.html?id=1"
+                                    class="view-details-btn">
+
+                                    View Details
+                                    <i class="bi bi-arrow-right"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRODUCT 2 -->
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="product-card">
+
+                            <div class="product-image">
+
+                                <span class="product-badge sale-badge">SALE</span>
+
+                                <button
+                                    class="wishlist-btn"
+                                    data-id="2"
+                                    type="button"
+                                    aria-label="Add Premium Casual Shirt to wishlist">
+
+                                    <i class="bi bi-heart"></i>
+
+                                </button>
+
+                                <img
+                                    src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600&auto=format&fit=crop&q=85"
+                                    alt="Premium Casual Shirt">
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <p class="product-category">
+                                    MEN'S FASHION
+                                </p>
+
+                                <h3>Premium Casual Shirt</h3>
+
+                                <div class="product-price">
+                                    <span>₹999</span>
+                                    <del>₹1,499</del>
+                                </div>
+
+                                <a href="product-details.html?id=2"
+                                    class="view-details-btn">
+
+                                    View Details
+                                    <i class="bi bi-arrow-right"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRODUCT 3 -->
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="product-card">
+
+                            <div class="product-image">
+
+                                <button
+                                    class="wishlist-btn"
+                                    data-id="3"
+                                    type="button"
+                                    aria-label="Add Everyday Handbag to wishlist">
+
+                                    <i class="bi bi-heart"></i>
+
+                                </button>
+
+                                <img
+                                    src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&auto=format&fit=crop&q=85"
+                                    alt="Everyday Handbag">
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <p class="product-category">
+                                    ACCESSORIES
+                                </p>
+
+                                <h3>Everyday Handbag</h3>
+
+                                <div class="product-price">
+                                    <span>₹1,299</span>
+                                    <del>₹1,799</del>
+                                </div>
+
+                                <a href="product-details.html?id=3"
+                                    class="view-details-btn">
+
+                                    View Details
+                                    <i class="bi bi-arrow-right"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRODUCT 4 -->
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="product-card">
+
+                            <div class="product-image">
+
+                                <span class="product-badge">POPULAR</span>
+
+                                <button
+                                    class="wishlist-btn"
+                                    data-id="4"
+                                    type="button"
+                                    aria-label="Add Classic Sneakers to wishlist">
+
+                                    <i class="bi bi-heart"></i>
+
+                                </button>
+
+                                <img
+                                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=85"
+                                    alt="Classic Sneakers">
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <p class="product-category">
+                                    FOOTWEAR
+                                </p>
+
+                                <h3>Classic Sneakers</h3>
+
+                                <div class="product-price">
+                                    <span>₹1,799</span>
+                                    <del>₹2,299</del>
+                                </div>
+
+                                <a href="product-details.html?id=4"
+                                    class="view-details-btn">
+
+                                    View Details
+                                    <i class="bi bi-arrow-right"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VIEW ALL BUTTON -->
+
+                <div class="text-center mt-5">
+
+                    <a href="shop.html" class="view-products-btn">
+
+                        View All Products
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SPECIAL OFFER SECTION -->
+
+        <section class="offer-section">
+
+            <div class="container">
+
+                <div class="offer-content">
+
+                    <p class="offer-label">
+                        LIMITED TIME OFFER
+                    </p>
+
+                    <h2>
+                        Upgrade Your Style.
+                        <span>Save More.</span>
+                    </h2>
+
+                    <p class="offer-description">
+                        Discover your favourite fashion essentials
+                        with exclusive discounts on selected collections.
+                    </p>
+
+                    <h3>UP TO 40% OFF</h3>
+
+                    <a href="shop.html" class="offer-btn">
+
+                        Shop the Sale
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CUSTOMER REVIEWS SECTION -->
+
+        <section class="testimonials-section">
+
+            <div class="container">
+
+                <div class="testimonial-heading">
+
+                    <p class="testimonial-label">
+                        CUSTOMER STORIES
+                    </p>
+
+                    <h2>What Our Customers Say</h2>
+
+                    <p>
+                        Real experiences from people who love
+                        shopping with StyleNest.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+
+                    <!-- REVIEW 1 -->
+
+                    <div class="col-lg-4 col-md-6">
+
+                        <div class="testimonial-card">
+
+                            <div class="review-stars">
+
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+
+                            </div>
+
+                            <p class="review-text">
+                                "Amazing quality and beautiful designs!
+                                The product looks exactly like the pictures.
+                                I really loved my shopping experience."
+                            </p>
+
+                            <div class="customer-info">
+
+                                <div class="customer-avatar">
+                                    <i class="bi bi-person-fill"></i>
+                                </div>
+
+                                <div>
+                                    <h5>Priya Sharma</h5>
+                                    <span>Verified Customer</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- REVIEW 2 -->
+
+                    <div class="col-lg-4 col-md-6">
+
+                        <div class="testimonial-card">
+
+                            <div class="review-stars">
+
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+
+                            </div>
+
+                            <p class="review-text">
+                                "StyleNest has a wonderful collection
+                                of trendy outfits. The quality is great
+                                and the prices are reasonable."
+                            </p>
+
+                            <div class="customer-info">
+
+                                <div class="customer-avatar">
+                                    <i class="bi bi-person-fill"></i>
+                                </div>
+
+                                <div>
+                                    <h5>Rahul Verma</h5>
+                                    <span>Verified Customer</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- REVIEW 3 -->
+
+                    <div class="col-lg-4 col-md-6">
+
+                        <div class="testimonial-card">
+
+                            <div class="review-stars">
+
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+
+                            </div>
+
+                            <p class="review-text">
+                                "I absolutely love the collection!
+                                The designs are stylish and elegant.
+                                Definitely looking forward to shopping again."
+                            </p>
+
+                            <div class="customer-info">
+
+                                <div class="customer-avatar">
+                                    <i class="bi bi-person-fill"></i>
+                                </div>
+
+                                <div>
+                                    <h5>Ananya Patel</h5>
+                                    <span>Verified Customer</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NEWSLETTER SECTION -->
+
+        <section class="newsletter-section">
+
+            <div class="container">
+
+                <div class="newsletter-content">
+
+                    <p class="newsletter-label">
+                        STAY IN STYLE
+                    </p>
+
+                    <h2>
+                        Get the Latest
+                        <span>Fashion Updates</span>
+                    </h2>
+
+                    <p class="newsletter-description">
+                        Subscribe to our newsletter and be the first
+                        to know about new collections, exclusive offers
+                        and the latest fashion trends.
+                    </p>
+
+                    <form class="newsletter-form" id="newsletterForm">
+
+                        <input
+                            type="email"
+                            id="newsletterEmail"
+                            placeholder="Enter your email address"
+                            required>
+
+                        <button type="submit">
+
+                            Subscribe
+                            <i class="bi bi-arrow-right"></i>
+
+                        </button>
+
+                    </form>
+
+                    <p class="newsletter-note" id="newsletterMessage">
+
+                        <i class="bi bi-shield-check"></i>
+                        We respect your privacy. Unsubscribe anytime.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="main-footer">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+
+                <!-- BRAND INFORMATION -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <a href="index.html" class="footer-logo">
+                        Style<span>Nest.</span>
+                    </a>
+
+                    <p class="footer-description">
+                        Discover your unique style with StyleNest.
+                        Explore modern fashion, timeless designs
+                        and everyday essentials made for you.
+                    </p>
+
+                </div>
+
+
+                <!-- QUICK LINKS -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <h5 class="footer-heading">
+                        Quick Links
+                    </h5>
+
+                    <ul class="footer-links">
+
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+
+                        <li>
+                            <a href="shop.html">Shop</a>
+                        </li>
+
+                        <li>
+                            <a href="about.html">About Us</a>
+                        </li>
+
+                        <li>
+                            <a href="contact.html">Contact Us</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- CUSTOMER CARE -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <h5 class="footer-heading">
+                        Customer Care
+                    </h5>
+
+                    <ul class="footer-links">
+
+                        <li>
+                            <a href="wishlist.html">My Wishlist</a>
+                        </li>
+
+                        <li>
+                            <a href="cart.html">Shopping Cart</a>
+                        </li>
+
+                        <li>
+                            <a href="orders.html">My Orders</a>
+                        </li>
+
+                        <li>
+                            <a href="contact.html">Help & Support</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER BOTTOM -->
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 StyleNest. All Rights Reserved.
+                </p>
+
+                <p>
+                    Designed with
+                    <i class="bi bi-heart-fill"></i>
+                    for Fashion Lovers.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- CUSTOM JAVASCRIPT -->
+
+    <script src="js/products.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,438 @@
+
+/* ===================================
+   STYLENEST - ABOUT PAGE CSS
+=================================== */
+
+:root {
+    --about-black: #24211f;
+    --about-gold: #b8955b;
+    --about-beige: #f8f5f0;
+    --about-text: #77716a;
+    --about-border: #e8e2d9;
+}
+
+/* GENERAL */
+
+.about-navbar {
+    background: #fff;
+    padding: 18px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.about-navbar .navbar-brand {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: var(--about-black);
+}
+
+.about-navbar .navbar-brand span,
+.footer-logo span {
+    color: var(--about-gold);
+}
+
+.about-navbar .nav-link {
+    color: var(--about-black);
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.about-navbar .nav-link:hover,
+.about-navbar .nav-link.active {
+    color: var(--about-gold);
+}
+
+.navbar-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.navbar-icons a {
+    color: var(--about-black);
+    font-size: 21px;
+    text-decoration: none;
+}
+
+/* HERO SECTION */
+
+.about-hero {
+    background: var(--about-beige);
+    padding: 90px 0;
+    text-align: center;
+}
+
+.about-hero-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.about-subtitle {
+    color: var(--about-gold);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.about-hero h1 {
+    font-size: 52px;
+    font-weight: 700;
+    color: var(--about-black);
+    margin-bottom: 18px;
+}
+
+.about-hero h1 span,
+.story-content h2 span,
+.section-heading h2 span,
+.about-cta-content h2 span {
+    color: var(--about-gold);
+}
+
+.about-hero-content > p:not(.about-subtitle) {
+    color: var(--about-text);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.about-breadcrumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.about-breadcrumb a {
+    color: var(--about-gold);
+    text-decoration: none;
+}
+
+/* OUR STORY SECTION */
+
+.our-story-section {
+    padding: 100px 0;
+    background: #fff;
+}
+
+.story-image {
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.story-image:hover img {
+    transform: scale(1.04);
+}
+
+.story-content {
+    padding: 20px 15px;
+}
+
+.story-content h2 {
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--about-black);
+    margin-bottom: 25px;
+}
+
+.story-content p:not(.about-subtitle) {
+    color: var(--about-text);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+/* COMMON BUTTON */
+
+.about-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--about-black);
+    color: #fff;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background: var(--about-gold);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* MISSION SECTION */
+
+.mission-section {
+    background: var(--about-beige);
+    padding: 90px 0;
+}
+
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.section-heading h2 {
+    color: var(--about-black);
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.section-heading > p:last-child {
+    color: var(--about-text);
+    line-height: 1.8;
+}
+
+.mission-card {
+    height: 100%;
+    background: #fff;
+    padding: 40px 35px;
+    border: 1px solid var(--about-border);
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.mission-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+}
+
+.mission-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--about-beige);
+    color: var(--about-gold);
+    border-radius: 50%;
+    font-size: 27px;
+    margin-bottom: 22px;
+}
+
+.mission-card h3 {
+    color: var(--about-black);
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    color: var(--about-text);
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* VALUES SECTION */
+
+.values-section {
+    background: #fff;
+    padding: 90px 0;
+}
+
+.value-card {
+    height: 100%;
+    text-align: center;
+    padding: 35px 20px;
+    border: 1px solid var(--about-border);
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+}
+
+.value-card > i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: var(--about-beige);
+    color: var(--about-gold);
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.value-card h4 {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--about-black);
+    margin-bottom: 12px;
+}
+
+.value-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--about-text);
+    margin-bottom: 0;
+}
+
+/* CTA SECTION */
+
+.about-cta-section {
+    background: var(--about-beige);
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.about-cta-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.about-cta-content h2 {
+    color: var(--about-black);
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.about-cta-content > p:not(.about-subtitle) {
+    color: var(--about-text);
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.about-footer {
+    background: var(--about-black);
+    color: #fff;
+    text-align: center;
+    padding: 55px 20px 20px;
+}
+
+.footer-logo {
+    color: #fff;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.about-footer > .container > p {
+    color: #c5bfb7;
+    margin-top: 12px;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.footer-social a {
+    color: #fff;
+    font-size: 19px;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    color: var(--about-gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid #48433e;
+    padding-top: 20px;
+    margin-top: 25px;
+}
+
+.footer-bottom p {
+    color: #bdb7af;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 991px) {
+
+    .about-hero {
+        padding: 70px 0;
+    }
+
+    .our-story-section {
+        padding: 70px 0;
+    }
+
+    .story-image {
+        height: 420px;
+    }
+
+    .story-content {
+        padding: 10px 0;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .about-hero h1 {
+        font-size: 38px;
+    }
+
+    .about-hero {
+        padding: 60px 0;
+    }
+
+    .story-image {
+        height: 350px;
+    }
+
+    .story-content h2,
+    .section-heading h2,
+    .about-cta-content h2 {
+        font-size: 30px;
+    }
+
+    .mission-section,
+    .values-section {
+        padding: 65px 0;
+    }
+
+    .mission-card {
+        padding: 30px 25px;
+    }
+
+    .about-cta-section {
+        padding: 65px 15px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .about-hero h1 {
+        font-size: 32px;
+    }
+
+    .story-image {
+        height: 280px;
+    }
+
+    .about-navbar .navbar-brand {
+        font-size: 25px;
+    }
+
+}

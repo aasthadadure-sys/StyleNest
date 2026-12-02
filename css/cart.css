@@ -1,0 +1,374 @@
+
+/* ===================================
+   STYLENEST - CART PAGE CSS
+=================================== */
+
+.cart-breadcrumb {
+    padding: 22px 0;
+    background: #faf8f5;
+}
+
+.cart-breadcrumb p {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+}
+
+.cart-breadcrumb a {
+    color: #777;
+    text-decoration: none;
+}
+
+.cart-breadcrumb a:hover {
+    color: #b58b65;
+}
+
+.cart-breadcrumb i {
+    margin: 0 10px;
+    font-size: 11px;
+}
+
+.cart-section {
+    padding: 65px 0 90px;
+    min-height: 500px;
+}
+
+.cart-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+.cart-subtitle {
+    color: #b58b65;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.cart-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #252525;
+    margin: 0;
+}
+
+.continue-shopping {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.continue-shopping:hover {
+    color: #b58b65;
+}
+
+.cart-table-heading {
+    display: grid;
+    grid-template-columns: 1fr 120px 100px;
+    gap: 15px;
+    padding: 15px 10px;
+    border-bottom: 1px solid #e9e5e0;
+    color: #777;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.cart-table-heading span:nth-child(2),
+.cart-table-heading span:nth-child(3) {
+    text-align: center;
+}
+
+.cart-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 120px 100px;
+    gap: 15px;
+    align-items: center;
+    padding: 22px 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-product {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-width: 0;
+}
+
+.cart-product img {
+    width: 105px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+    background: #f6f3ef;
+}
+
+.cart-product-info h5 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #292929;
+    margin-bottom: 8px;
+}
+
+.cart-product-info p {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.cart-product-info .cart-price {
+    color: #b58b65;
+    font-size: 15px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.remove-item {
+    background: none;
+    border: none;
+    color: #999;
+    font-size: 12px;
+    padding: 0;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.remove-item:hover {
+    color: #c0392b;
+}
+
+.cart-quantity {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #ddd;
+    width: 105px;
+    margin: auto;
+}
+
+.cart-quantity button {
+    border: none;
+    background: transparent;
+    width: 30px;
+    height: 35px;
+    color: #333;
+}
+
+.cart-quantity span {
+    min-width: 30px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.cart-item-subtotal {
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: #292929;
+}
+
+.order-summary {
+    background: #faf8f5;
+    padding: 28px 24px;
+    border-radius: 5px;
+}
+
+.order-summary h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.summary-row,
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    font-size: 14px;
+    color: #666;
+}
+
+.summary-row span:last-child {
+    color: #292929;
+    font-weight: 600;
+}
+
+.shipping-message {
+    font-size: 12px;
+    color: #54845b;
+    margin: 5px 0 20px;
+    line-height: 1.6;
+}
+
+.summary-divider {
+    height: 1px;
+    background: #ded8d0;
+    margin: 20px 0;
+}
+
+.summary-total {
+    color: #292929;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.summary-total strong {
+    font-size: 22px;
+    color: #b58b65;
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 15px;
+    background: #252525;
+    color: white;
+    border: 1px solid #252525;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.checkout-btn:hover {
+    background: #b58b65;
+    border-color: #b58b65;
+}
+
+.checkout-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.checkout-btn i {
+    margin-left: 8px;
+}
+
+.secure-payment {
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+    margin-top: 20px;
+}
+
+.secure-payment i {
+    color: #54845b;
+    margin-right: 5px;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.empty-cart i {
+    font-size: 55px;
+    color: #c9b49f;
+}
+
+.empty-cart h3 {
+    font-family: 'Playfair Display', serif;
+    margin: 20px 0 10px;
+}
+
+.empty-cart p {
+    color: #777;
+    font-size: 14px;
+}
+
+.empty-cart a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #252525;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.empty-cart a:hover {
+    background: #b58b65;
+}
+
+@media (max-width: 767px) {
+
+    .cart-section {
+        padding: 40px 0 60px;
+    }
+
+    .cart-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .cart-heading h1 {
+        font-size: 30px;
+    }
+
+    .cart-table-heading {
+        display: none;
+    }
+
+    .cart-item {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .cart-product {
+        align-items: flex-start;
+    }
+
+    .cart-product img {
+        width: 90px;
+        height: 110px;
+    }
+
+    .cart-quantity {
+        margin: 0;
+    }
+
+    .cart-item-subtotal {
+        text-align: left;
+    }
+
+    .cart-item-subtotal::before {
+        content: "Subtotal: ";
+        font-weight: 400;
+        color: #777;
+    }
+}
+
+/* ===================================
+   REMOVE FROM CART BUTTON
+=================================== */
+
+.remove-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 10px;
+    padding: 7px 13px;
+    border: 1px solid #e7baba;
+    border-radius: 5px;
+    background: #fff;
+    color: #c0392b;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.remove-item:hover {
+    background: #c0392b;
+    color: #fff;
+    border-color: #c0392b;
+}
+
+.remove-item i {
+    font-size: 14px;
+}
